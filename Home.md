@@ -15,4 +15,4 @@ Notification
 ![](https://cloud.githubusercontent.com/assets/15674273/16830577/84eb7d00-49bd-11e6-9bd0-334074d37fd4.PNG)
 
 Expanded Notification
-![](https://cloud.githubusercontent.com/assets/15674273/16830577/84eb7d00-49bd-11e6-9bd0-334074d37fd4.PNG)
+![](https://cloud.githubusercontent.com/assets/15674273/16830581/8873cd88-49bd-11e6-9de8-41be58e1f32b.PNG)
