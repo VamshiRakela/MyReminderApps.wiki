@@ -1,2 +1,3 @@
-![](https://cloud.githubusercontent.com/assets/15674273/16830163/d074a452-49ba-11e6-876a-260682ba4ee0.PNG)
 Welcome to the MyReminderApps wiki!
+Images of MyReminderApps
+
